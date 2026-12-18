@@ -6,6 +6,8 @@ Le village des collines **animé** de tazzdel. En carte Home Assistant, avec tes
 
 La carte détecte toute seule les batteries **Izypower / Isypower** ou **Zendure**, ainsi que le compteur réseau, le solaire, la voiture et le ballon.
 
+> 💡 **Détection automatique** : laisse-la faire à l’installation, puis corrige dans l’éditeur visuel (section « Capteurs ») ou en YAML les capteurs qui ne sont pas les bons (réseau, voiture, solaire…). Ce que tu saisis a toujours la priorité sur la détection.
+
 ## Installation
 
 **Home Assistant 2026.11 ou plus récent** : Paramètres → Marketplace → Ajouter depuis un lien → `https://github.com/Biwaire/Tazzdel-Biwaire-village-card`.
